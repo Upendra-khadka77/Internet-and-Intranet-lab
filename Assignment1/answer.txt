@@ -1,0 +1,4 @@
+
+1. I used article for each project because every project is an independent and self-contained piece of content.
+2. Two possible reasons are an incorrect CSS selector and an incorrect stylesheet file path.
+3. box-sizing: border-box makes the element's width and height include its padding and border.
